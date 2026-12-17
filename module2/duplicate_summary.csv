@@ -1,0 +1,18 @@
+dataset,exact_duplicate_rows,key_duplicate_rows,key_columns
+olist_customers_dataset.csv,0,0,customer_id
+olist_geolocation_dataset.csv,261831,411716,"geolocation_zip_code_prefix, geolocation_lat, geolocation_lng"
+olist_order_items_dataset.csv,0,0,"order_id, order_item_id"
+olist_order_payments_dataset.csv,0,0,"order_id, payment_sequential"
+olist_order_reviews_dataset.csv,0,1603,review_id
+olist_orders_dataset.csv,0,0,order_id
+olist_products_dataset.csv,0,0,product_id
+olist_sellers_dataset.csv,0,0,seller_id
+product_category_name_translation.csv,0,0,product_category_name
+olist_closed_deals_dataset.csv,0,0,mql_id
+olist_marketing_qualified_leads_dataset.csv,0,0,mql_id
+customer_retention_features.csv,0,0,"customer_id, snapshot_date"
+daily_product_demand.csv,0,0,"product_id, date"
+delivery_delay_training.csv,0,0,delivery_id
+model_monitoring_drift_sample.csv,0,0,"monitoring_month, feature_name"
+review_sentiment_training.csv,0,0,review_id
+review_sentiment_unlabeled.csv,0,0,review_id

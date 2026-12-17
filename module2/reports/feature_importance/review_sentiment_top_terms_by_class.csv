@@ -1,0 +1,91 @@
+class,feature,log_probability,rank
+negative,text_length_chars,-0.41027772322672185,1
+negative,text_length_words,-2.133006648895602,2
+negative,unique_word_count,-2.158625975568757,3
+negative,avg_word_length,-2.8072936464209413,4
+negative,negation_word_count,-4.654628545972049,5
+negative,negative_word_count,-4.671897854654235,6
+negative,positive_word_count,-5.668534241350736,7
+negative,tfidf:not,-6.322602827754578,8
+negative,tfidf:the,-6.593800203198607,9
+negative,sentiment_word_ratio,-6.690380053310557,10
+negative,tfidf:quality,-6.741775637125589,11
+negative,tfidf:was,-6.896634462902193,12
+negative,tfidf:recommend it,-6.977223182418645,13
+negative,tfidf:would,-6.977223182418645,14
+negative,tfidf:the price,-6.977223182418645,15
+negative,tfidf:would not,-6.977223182418645,16
+negative,tfidf:poor quality,-6.977223182418645,17
+negative,tfidf:poor,-6.977223182418645,18
+negative,tfidf:price,-6.977223182418645,19
+negative,tfidf:quality for,-6.977223182418645,20
+negative,tfidf:not recommend,-6.977223182418645,21
+negative,tfidf:price would,-6.977223182418645,22
+negative,tfidf:it,-7.121015278099421,23
+negative,tfidf:and,-7.251293585793738,24
+negative,tfidf:for,-7.425168163797477,25
+negative,tfidf:delivery was,-7.594229511129086,26
+negative,tfidf:delivery,-7.594229511129086,27
+negative,uppercase_ratio,-7.754883617399807,28
+negative,tfidf:product,-7.8425249182289996,29
+negative,tfidf:with,-12.836685842680225,30
+neutral,text_length_chars,-0.3605781735803024,1
+neutral,unique_word_count,-2.216923415299277,2
+neutral,text_length_words,-2.216923415299277,3
+neutral,avg_word_length,-2.594544482711145,4
+neutral,tfidf:is,-6.295371880961644,5
+neutral,tfidf:product is,-6.295371880961644,6
+neutral,tfidf:with,-6.798587253938469,7
+neutral,tfidf:product,-7.102432911391595,8
+neutral,tfidf:it,-7.2480367606386835,9
+neutral,tfidf:delivery was,-7.268860656934162,10
+neutral,tfidf:delivery,-7.268860656934162,11
+neutral,tfidf:was,-7.360903266439067,12
+neutral,tfidf:for,-7.470024159573112,13
+neutral,tfidf:and,-7.7147248881535875,14
+neutral,tfidf:the,-7.811186752220241,15
+neutral,uppercase_ratio,-8.039776095269309,16
+neutral,tfidf:recommend it,-12.743708487037994,17
+neutral,tfidf:the price,-12.743708487037994,18
+neutral,tfidf:would not,-12.743708487037994,19
+neutral,tfidf:would,-12.743708487037994,20
+neutral,sentiment_word_ratio,-12.743708487037994,21
+neutral,positive_word_count,-12.743708487037994,22
+neutral,negative_word_count,-12.743708487037994,23
+neutral,negation_word_count,-12.743708487037994,24
+neutral,tfidf:poor,-12.743708487037994,25
+neutral,tfidf:poor quality,-12.743708487037994,26
+neutral,tfidf:price,-12.743708487037994,27
+neutral,tfidf:price would,-12.743708487037994,28
+neutral,tfidf:quality for,-12.743708487037994,29
+neutral,tfidf:quality,-12.743708487037994,30
+positive,text_length_chars,-0.3763420858062325,1
+positive,unique_word_count,-2.231478113509601,2
+positive,text_length_words,-2.231478113509601,3
+positive,avg_word_length,-2.632794399113598,4
+positive,positive_word_count,-4.1104686976586216,5
+positive,sentiment_word_ratio,-6.346822841648783,6
+positive,tfidf:product,-6.514406117111574,7
+positive,tfidf:and,-6.575402160315107,8
+positive,tfidf:the,-6.869842960402665,9
+positive,tfidf:for,-7.12982137370144,10
+positive,tfidf:delivery,-7.134262734013338,11
+positive,tfidf:delivery was,-7.134262734013338,12
+positive,tfidf:with,-7.218704367585162,13
+positive,tfidf:was,-7.22637247323099,14
+positive,tfidf:quality,-7.292430986761311,15
+positive,uppercase_ratio,-7.9072553364239635,16
+positive,tfidf:recommend it,-12.789962565281359,17
+positive,tfidf:the price,-12.789962565281359,18
+positive,tfidf:would not,-12.789962565281359,19
+positive,tfidf:would,-12.789962565281359,20
+positive,negative_word_count,-12.789962565281359,21
+positive,negation_word_count,-12.789962565281359,22
+positive,tfidf:quality for,-12.789962565281359,23
+positive,tfidf:product is,-12.789962565281359,24
+positive,tfidf:poor,-12.789962565281359,25
+positive,tfidf:poor quality,-12.789962565281359,26
+positive,tfidf:price,-12.789962565281359,27
+positive,tfidf:price would,-12.789962565281359,28
+positive,tfidf:is,-12.789962565281359,29
+positive,tfidf:it,-12.789962565281359,30

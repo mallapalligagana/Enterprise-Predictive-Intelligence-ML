@@ -1,0 +1,74 @@
+{
+  "customer_retention": {
+    "column_count": 24,
+    "exact_duplicate_rows": 0,
+    "feature_count": 21,
+    "infinite_values": {},
+    "invalid_negative_values": {},
+    "missing_values": {},
+    "row_count": 30000
+  },
+  "delivery_delay_olist": {
+    "column_count": 32,
+    "exact_duplicate_rows": 0,
+    "feature_count": 28,
+    "infinite_values": {},
+    "invalid_negative_values": {
+      "approval_to_carrier_hours": 0,
+      "estimated_duration_days": 0,
+      "purchase_to_approval_hours": 0
+    },
+    "missing_values": {
+      "approval_to_carrier_hours": 1365,
+      "average_volume_cm3": 16,
+      "maximum_weight_g": 16,
+      "purchase_to_approval_hours": 14
+    },
+    "row_count": 96470
+  },
+  "delivery_delay_synthetic": {
+    "column_count": 18,
+    "exact_duplicate_rows": 0,
+    "feature_count": 6,
+    "infinite_values": {},
+    "invalid_negative_values": {},
+    "missing_values": {},
+    "row_count": 40000
+  },
+  "marketing_conversion": {
+    "column_count": 28,
+    "exact_duplicate_rows": 0,
+    "feature_count": 23,
+    "infinite_values": {},
+    "invalid_negative_values": {},
+    "missing_values": {},
+    "row_count": 7999
+  },
+  "product_demand": {
+    "column_count": 27,
+    "exact_duplicate_rows": 0,
+    "feature_count": 24,
+    "infinite_values": {},
+    "invalid_negative_values": {},
+    "missing_values": {},
+    "row_count": 107400
+  },
+  "review_sentiment_training": {
+    "column_count": 18,
+    "exact_duplicate_rows": 0,
+    "feature_count": 13,
+    "infinite_values": {},
+    "invalid_negative_values": {},
+    "missing_values": {},
+    "row_count": 20000
+  },
+  "review_sentiment_unlabeled": {
+    "column_count": 17,
+    "exact_duplicate_rows": 0,
+    "feature_count": 13,
+    "infinite_values": {},
+    "invalid_negative_values": {},
+    "missing_values": {},
+    "row_count": 2000
+  }
+}

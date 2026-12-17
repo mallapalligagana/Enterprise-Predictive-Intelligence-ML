@@ -1,0 +1,204 @@
+{
+  "pipelines": {
+    "customer_retention": {
+      "boundary": "target predicts no purchase in next 90 days",
+      "categorical_columns": [
+        "marketing_email_opt_in"
+      ],
+      "clip_columns": [
+        "avg_order_value",
+        "days_since_last_order"
+      ],
+      "excluded_columns": [
+        "customer_id",
+        "snapshot_date",
+        "no_purchase_next_90d"
+      ],
+      "features": [
+        "tenure_months",
+        "orders_last_180d",
+        "avg_order_value",
+        "days_since_last_order",
+        "discount_order_share",
+        "returns_last_180d",
+        "support_tickets_last_180d",
+        "sessions_last_30d",
+        "marketing_email_opt_in"
+      ],
+      "numerical_columns": [
+        "tenure_months",
+        "orders_last_180d",
+        "avg_order_value",
+        "days_since_last_order",
+        "discount_order_share",
+        "returns_last_180d",
+        "support_tickets_last_180d",
+        "sessions_last_30d"
+      ],
+      "pipeline": "module2/outputs/pipelines/customer_retention_pipeline.joblib",
+      "split_method": "stratified random split; all rows share one snapshot date",
+      "target": "no_purchase_next_90d"
+    },
+    "delivery_delay": {
+      "categorical_columns": [
+        "weather_at_dispatch",
+        "region"
+      ],
+      "clip_columns": [
+        "distance_km",
+        "package_weight_g"
+      ],
+      "excluded_columns": [
+        "delivery_id",
+        "actual_delivery_days",
+        "delay_days",
+        "late_delivery"
+      ],
+      "features": [
+        "distance_km",
+        "package_weight_g",
+        "seller_historical_rating",
+        "carrier_load_index",
+        "order_weekday",
+        "promised_delivery_days",
+        "weather_at_dispatch",
+        "region"
+      ],
+      "numerical_columns": [
+        "distance_km",
+        "package_weight_g",
+        "seller_historical_rating",
+        "carrier_load_index",
+        "order_weekday",
+        "promised_delivery_days"
+      ],
+      "pipeline": "module2/outputs/pipelines/delivery_delay_pipeline.joblib",
+      "split_method": "stratified random split; no timestamp available",
+      "target": "late_delivery"
+    },
+    "marketing_conversion": {
+      "categorical_columns": [
+        "landing_page_id",
+        "origin"
+      ],
+      "clip_columns": [],
+      "excluded_columns": [
+        "mql_id",
+        "first_contact_date",
+        "won_date",
+        "seller_id",
+        "sdr_id",
+        "sr_id",
+        "business_segment",
+        "lead_type",
+        "lead_behaviour_profile",
+        "has_company",
+        "has_gtin",
+        "average_stock",
+        "business_type",
+        "declared_product_catalog_size",
+        "declared_monthly_revenue",
+        "converted_to_closed_deal"
+      ],
+      "features": [
+        "contact_year",
+        "contact_month",
+        "contact_day",
+        "contact_day_of_week",
+        "contact_week_of_year",
+        "contact_day_of_year",
+        "contact_is_month_end",
+        "contact_is_month_start",
+        "landing_page_id",
+        "origin"
+      ],
+      "numerical_columns": [
+        "contact_year",
+        "contact_month",
+        "contact_day",
+        "contact_day_of_week",
+        "contact_week_of_year",
+        "contact_day_of_year",
+        "contact_is_month_end",
+        "contact_is_month_start"
+      ],
+      "pipeline": "module2/outputs/pipelines/marketing_conversion_pipeline.joblib",
+      "split_method": "chronological split by first-contact date",
+      "target": "converted_to_closed_deal",
+      "target_counts": {
+        "0": 7158,
+        "1": 841
+      },
+      "target_definition": "1 when a closed-deal record exists for mql_id and won_date is on or after first_contact_date; otherwise 0",
+      "temporally_invalid_rows_excluded": 1
+    },
+    "product_demand": {
+      "categorical_columns": [
+        "product_id"
+      ],
+      "clip_columns": [],
+      "date_range": {
+        "test": [
+          "2024-09-11 00:00:00",
+          "2024-12-30 00:00:00"
+        ],
+        "train": [
+          "2023-01-01 00:00:00",
+          "2024-05-24 00:00:00"
+        ],
+        "validation": [
+          "2024-05-25 00:00:00",
+          "2024-09-10 00:00:00"
+        ]
+      },
+      "excluded_columns": [
+        "date",
+        "day_of_week",
+        "month",
+        "units_sold"
+      ],
+      "features": [
+        "date_year",
+        "date_month",
+        "date_day",
+        "date_day_of_week",
+        "date_week_of_year",
+        "date_day_of_year",
+        "date_is_month_end",
+        "date_is_month_start",
+        "promotion_flag",
+        "product_id"
+      ],
+      "numerical_columns": [
+        "date_year",
+        "date_month",
+        "date_day",
+        "date_day_of_week",
+        "date_week_of_year",
+        "date_day_of_year",
+        "date_is_month_end",
+        "date_is_month_start",
+        "promotion_flag"
+      ],
+      "pipeline": "module2/outputs/pipelines/product_demand_pipeline.joblib",
+      "split_method": "chronological split by unique date",
+      "target": "units_sold"
+    },
+    "review_sentiment": {
+      "cleaning": "lowercase, HTML/URL removal, punctuation removal, whitespace normalization",
+      "excluded_columns": [
+        "review_id",
+        "language",
+        "source_type",
+        "sentiment_label"
+      ],
+      "features": [
+        "review_text"
+      ],
+      "pipeline": "module2/outputs/pipelines/review_sentiment_pipeline.joblib",
+      "split_method": "stratified random split",
+      "target": "sentiment_label",
+      "tfidf": "1-2 grams, min_df=2, max_df=.95, sublinear TF"
+    }
+  }
+}

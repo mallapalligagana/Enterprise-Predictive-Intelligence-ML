@@ -1,0 +1,18 @@
+dataset,relative_path,purpose,rows,columns,full_duplicate_records,key_duplicate_records,key_columns_checked,missing_cells,missing_percent,first_date,last_date
+olist_customers_dataset.csv,archive (3)/olist_customers_dataset.csv,Customer identifiers and customer location.,99441,5,0,0,customer_id,0,0.0,,
+olist_geolocation_dataset.csv,archive (3)/olist_geolocation_dataset.csv,ZIP-prefix latitude/longitude and location names.,1000163,5,261831,411716,"geolocation_zip_code_prefix, geolocation_lat, geolocation_lng",0,0.0,,
+olist_order_items_dataset.csv,archive (3)/olist_order_items_dataset.csv,"Order-item product, seller, price, and freight details.",112650,7,0,0,"order_id, order_item_id",0,0.0,2016-09-19 00:15:34,2020-04-09 22:35:08
+olist_order_payments_dataset.csv,archive (3)/olist_order_payments_dataset.csv,"Order payment method, installments, and values.",103886,5,0,0,"order_id, payment_sequential",0,0.0,,
+olist_order_reviews_dataset.csv,archive (3)/olist_order_reviews_dataset.csv,Order review scores and optional review text.,99224,7,0,1603,review_id,145903,21.0063,2016-10-02 00:00:00,2018-10-29 12:27:35
+olist_orders_dataset.csv,archive (3)/olist_orders_dataset.csv,Order lifecycle timestamps and order status.,99441,8,0,0,order_id,4908,0.6169,2016-09-04 21:15:19,2018-11-12 00:00:00
+olist_products_dataset.csv,archive (3)/olist_products_dataset.csv,"Product attributes, category, dimensions, and weight.",32951,9,0,0,product_id,2448,0.8255,,
+olist_sellers_dataset.csv,archive (3)/olist_sellers_dataset.csv,Seller identifiers and seller location.,3095,4,0,0,seller_id,0,0.0,,
+product_category_name_translation.csv,archive (3)/product_category_name_translation.csv,Portuguese-to-English product category mapping.,71,2,0,0,product_category_name,0,0.0,,
+olist_closed_deals_dataset.csv,archive (4)/olist_closed_deals_dataset.csv,Won-deal seller and sales qualification attributes.,842,14,0,0,mql_id,3300,27.9946,2017-12-05 02:00:00,2018-11-14 18:04:19
+olist_marketing_qualified_leads_dataset.csv,archive (4)/olist_marketing_qualified_leads_dataset.csv,Marketing-qualified lead acquisition details.,8000,4,0,0,mql_id,60,0.1875,2017-06-14 00:00:00,2018-05-31 00:00:00
+customer_retention_features.csv,customer_retention_features.csv,Customer snapshot features and 90-day purchase label.,30000,12,0,0,"customer_id, snapshot_date",0,0.0,2024-01-01 00:00:00,2024-01-01 00:00:00
+daily_product_demand.csv,daily_product_demand.csv,Daily synthetic product demand observations.,109500,6,0,0,"product_id, date",0,0.0,2023-01-01 00:00:00,2024-12-30 00:00:00
+delivery_delay_training.csv,delivery_delay_training.csv,Synthetic delivery-delay baseline training data.,40000,12,0,0,delivery_id,0,0.0,,
+model_monitoring_drift_sample.csv,model_monitoring_drift_sample.csv,Monthly feature-summary monitoring observations.,80,4,0,0,"monitoring_month, feature_name",0,0.0,2024-01-01 00:00:00,2024-08-01 00:00:00
+review_sentiment_training.csv,review_sentiment_training.csv,Labeled synthetic review sentiment examples.,20000,5,0,0,review_id,0,0.0,,
+review_sentiment_unlabeled.csv,review_sentiment_unlabeled.csv,Unlabeled synthetic review text for inference.,2000,4,0,0,review_id,0,0.0,,

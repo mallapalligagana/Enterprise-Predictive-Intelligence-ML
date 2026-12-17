@@ -1,0 +1,21 @@
+task,method,selected_feature
+review_sentiment,selectkbest,negation_word_count
+review_sentiment,selectkbest,negative_word_count
+review_sentiment,selectkbest,positive_word_count
+review_sentiment,selectkbest,sentiment_word_ratio
+review_sentiment,selectkbest,text_length_words
+review_sentiment,selectkbest,tfidf:is
+review_sentiment,selectkbest,tfidf:not
+review_sentiment,selectkbest,tfidf:not recommend
+review_sentiment,selectkbest,tfidf:poor
+review_sentiment,selectkbest,tfidf:poor quality
+review_sentiment,selectkbest,tfidf:price
+review_sentiment,selectkbest,tfidf:price would
+review_sentiment,selectkbest,tfidf:product
+review_sentiment,selectkbest,tfidf:product is
+review_sentiment,selectkbest,tfidf:quality for
+review_sentiment,selectkbest,tfidf:recommend it
+review_sentiment,selectkbest,tfidf:the price
+review_sentiment,selectkbest,tfidf:would
+review_sentiment,selectkbest,tfidf:would not
+review_sentiment,selectkbest,unique_word_count

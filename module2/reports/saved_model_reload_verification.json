@@ -1,0 +1,71 @@
+{
+  "customer_retention": {
+    "prediction_examples": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    "predictions_generated": 10,
+    "reloaded": true
+  },
+  "delivery_delay": {
+    "prediction_examples": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    "predictions_generated": 10,
+    "reloaded": true
+  },
+  "marketing_conversion": {
+    "prediction_examples": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    "predictions_generated": 10,
+    "reloaded": true
+  },
+  "product_demand": {
+    "prediction_examples": {
+      "historical_average": [
+        26.344758064516128,
+        29.29233870967742,
+        15.05241935483871,
+        22.56048387096774,
+        6.735887096774194
+      ],
+      "naive": [
+        25.0,
+        13.0,
+        14.0,
+        27.0,
+        6.0
+      ]
+    },
+    "predictions_generated": 10,
+    "reloaded": true,
+    "selected_by_validation_mae": "historical_average",
+    "strategies": [
+      "naive",
+      "historical_average"
+    ]
+  },
+  "review_sentiment": {
+    "prediction_examples": [
+      "positive",
+      "negative",
+      "positive",
+      "positive",
+      "neutral"
+    ],
+    "predictions_generated": 10,
+    "reloaded": true
+  }
+}

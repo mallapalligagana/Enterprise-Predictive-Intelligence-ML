@@ -1,0 +1,28 @@
+task,split,class,count,percentage,split_resampled,recommended_training_class_weight,handling_recommendation
+customer_retention,train,0,13693,65.20476190476191,False,,no class weighting; imbalance does not justify it
+customer_retention,train,1,7307,34.7952380952381,False,,no class weighting; imbalance does not justify it
+customer_retention,validation,0,2934,65.2,False,,no class weighting; imbalance does not justify it
+customer_retention,validation,1,1566,34.8,False,,no class weighting; imbalance does not justify it
+customer_retention,test,0,2935,65.22222222222223,False,,no class weighting; imbalance does not justify it
+customer_retention,test,1,1565,34.77777777777778,False,,no class weighting; imbalance does not justify it
+delivery_delay,train,1,16602,59.292857142857144,False,,no class weighting; imbalance does not justify it
+delivery_delay,train,0,11398,40.707142857142856,False,,no class weighting; imbalance does not justify it
+delivery_delay,validation,1,3558,59.3,False,,no class weighting; imbalance does not justify it
+delivery_delay,validation,0,2442,40.699999999999996,False,,no class weighting; imbalance does not justify it
+delivery_delay,test,1,3557,59.28333333333333,False,,no class weighting; imbalance does not justify it
+delivery_delay,test,0,2443,40.71666666666667,False,,no class weighting; imbalance does not justify it
+marketing_conversion,train,0,3476,91.76346356916578,False,0.5448791714614499,class_weight='balanced' for training only
+marketing_conversion,train,1,312,8.236536430834214,False,6.07051282051282,class_weight='balanced' for training only
+marketing_conversion,validation,0,1735,85.51010349926071,False,0.5448791714614499,class_weight='balanced' for training only
+marketing_conversion,validation,1,294,14.48989650073928,False,6.07051282051282,class_weight='balanced' for training only
+marketing_conversion,test,0,1947,89.23006416131989,False,0.5448791714614499,class_weight='balanced' for training only
+marketing_conversion,test,1,235,10.76993583868011,False,6.07051282051282,class_weight='balanced' for training only
+review_sentiment,train,positive,8088,57.77142857142857,False,0.5769864820309925,class_weight='balanced' for training only
+review_sentiment,train,negative,3506,25.042857142857144,False,1.3310515307092603,class_weight='balanced' for training only
+review_sentiment,train,neutral,2406,17.185714285714283,False,1.9395954558049322,class_weight='balanced' for training only
+review_sentiment,validation,positive,1734,57.8,False,0.5769864820309925,class_weight='balanced' for training only
+review_sentiment,validation,negative,751,25.033333333333335,False,1.3310515307092603,class_weight='balanced' for training only
+review_sentiment,validation,neutral,515,17.166666666666668,False,1.9395954558049322,class_weight='balanced' for training only
+review_sentiment,test,positive,1733,57.766666666666666,False,0.5769864820309925,class_weight='balanced' for training only
+review_sentiment,test,negative,751,25.033333333333335,False,1.3310515307092603,class_weight='balanced' for training only
+review_sentiment,test,neutral,516,17.2,False,1.9395954558049322,class_weight='balanced' for training only
